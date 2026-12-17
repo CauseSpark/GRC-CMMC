@@ -1,0 +1,26 @@
+{
+  "_comment": "Edit these lists to fit the document set you are reviewing. All tool names here are fictional.",
+  "retired_tools": [
+    "LogHarbor",
+    "VaultKeep 6",
+    "TicketTrail"
+  ],
+  "review_topics": {
+    "privileged account review": {
+      "control": "3.1.5",
+      "keywords": ["privileged account", "privileged accounts", "administrator account", "administrator accounts"]
+    },
+    "audit log review": {
+      "control": "3.3.5",
+      "keywords": ["audit log", "audit logs", "audit records"]
+    },
+    "incident response test": {
+      "control": "3.6.3",
+      "keywords": ["incident response capability", "tabletop exercise", "tabletop exercises"]
+    },
+    "baseline configuration review": {
+      "control": "3.4.1",
+      "keywords": ["baseline configuration", "baseline configurations"]
+    }
+  }
+}
