@@ -1,6 +1,6 @@
 # RMF ATO Package Templates
 
-[![tests](https://github.com/CauseSpark/rmf-ato-package-templates/actions/workflows/tests.yml/badge.svg)](https://github.com/CauseSpark/rmf-ato-package-templates/actions/workflows/tests.yml)
+[![tests](https://github.com/CauseSpark/cmmc-grc/actions/workflows/rmf-ato-package-templates.yml/badge.svg)](https://github.com/CauseSpark/cmmc-grc/actions/workflows/rmf-ato-package-templates.yml)
 
 Plain-language templates for a NIST Risk Management Framework (RMF) authorization package,
 a complete worked example for a fictional system, and a small tested Python tool for FIPS 199
@@ -58,8 +58,8 @@ there. You can also paste [`diagrams/rmf_process.mmd`](diagrams/rmf_process.mmd)
 ## Quick start
 
 ```bash
-git clone https://github.com/CauseSpark/rmf-ato-package-templates.git
-cd rmf-ato-package-templates
+git clone https://github.com/CauseSpark/cmmc-grc.git
+cd cmmc-grc/authorization-and-documents/rmf-ato-package-templates
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements-dev.txt
 

@@ -1,8 +1,15 @@
-name: tests
+name: nist-800-171-toolkit
 
 on:
   push:
+    paths:
+      - "scoring-and-mapping/nist-800-171-toolkit/**"
+      - ".github/workflows/nist-800-171-toolkit.yml"
   pull_request:
+    paths:
+      - "scoring-and-mapping/nist-800-171-toolkit/**"
+      - ".github/workflows/nist-800-171-toolkit.yml"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -10,6 +17,9 @@ permissions:
 jobs:
   pytest:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: scoring-and-mapping/nist-800-171-toolkit
     strategy:
       matrix:
         python-version: ["3.10", "3.11", "3.12"]

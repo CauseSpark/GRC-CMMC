@@ -1,9 +1,15 @@
-name: tests
+name: rmf-ato-package-templates
 
 on:
   push:
-    branches: [main]
+    paths:
+      - "authorization-and-documents/rmf-ato-package-templates/**"
+      - ".github/workflows/rmf-ato-package-templates.yml"
   pull_request:
+    paths:
+      - "authorization-and-documents/rmf-ato-package-templates/**"
+      - ".github/workflows/rmf-ato-package-templates.yml"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -11,6 +17,9 @@ permissions:
 jobs:
   pytest:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: authorization-and-documents/rmf-ato-package-templates
     strategy:
       matrix:
         python-version: ["3.10", "3.12", "3.13"]

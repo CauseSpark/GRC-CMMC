@@ -75,9 +75,9 @@ two weeks, then the full list.
    or a configuration export.
 2. The ISSO checks the proof. For assessment findings, the ISSO re-performs the original test
    where possible. For AHR-2026-001, that means re-running the AC-2(3) test in
-   [control-audit-evidence-kit](https://github.com/CauseSpark/control-audit-evidence-kit).
+   [control-audit-evidence-kit](https://github.com/CauseSpark/cmmc-grc/tree/main/assessment-and-reporting/control-audit-evidence-kit).
 3. Set Status to Closed, record the completion date and evidence, and re-score the matching
-   risk in the [risk register](https://github.com/CauseSpark/risk-assessment-800-30).
+   risk in the [risk register](https://github.com/CauseSpark/cmmc-grc/tree/main/assessment-and-reporting/risk-assessment-800-30).
 
 ## Sources
 

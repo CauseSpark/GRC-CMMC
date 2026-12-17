@@ -1,6 +1,6 @@
 # nist-800-171-toolkit
 
-![tests](https://github.com/CauseSpark/nist-800-171-toolkit/actions/workflows/tests.yml/badge.svg)
+![tests](https://github.com/CauseSpark/cmmc-grc/actions/workflows/nist-800-171-toolkit.yml/badge.svg)
 
 A small, tested toolkit for practicing a **NIST SP 800-171 self-assessment** the way the DoD scores it. It includes a 110-requirement catalog with DoD point weights, a scoring calculator, SSP and POA&M templates, and a worked example for a fictional company, **Acme Defense Fabrication**.
 
@@ -26,8 +26,8 @@ I built this while moving from network defense into GRC and CMMC work. I wanted 
 ## Quick start
 
 ```bash
-git clone https://github.com/CauseSpark/nist-800-171-toolkit.git
-cd nist-800-171-toolkit
+git clone https://github.com/CauseSpark/cmmc-grc.git
+cd cmmc-grc/scoring-and-mapping/nist-800-171-toolkit
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements-dev.txt
 

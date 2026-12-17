@@ -1,6 +1,6 @@
 # dod-8140-workforce-tracker
 
-[![tests](https://github.com/CauseSpark/dod-8140-workforce-tracker/actions/workflows/tests.yml/badge.svg)](https://github.com/CauseSpark/dod-8140-workforce-tracker/actions/workflows/tests.yml)
+[![tests](https://github.com/CauseSpark/cmmc-grc/actions/workflows/dod-8140-workforce-tracker.yml/badge.svg)](https://github.com/CauseSpark/cmmc-grc/actions/workflows/dod-8140-workforce-tracker.yml)
 
 A small Python toolkit for tracking a cyber workforce against **DoD Manual 8140.03**.
 It flags certifications that are about to expire and shows which people have a
@@ -44,8 +44,8 @@ For a plain-language background, see [`docs/overview.md`](docs/overview.md). It 
 Requires Python 3.10+. The tools use only the standard library; pytest is needed only for the tests.
 
 ```bash
-git clone https://github.com/CauseSpark/dod-8140-workforce-tracker.git
-cd dod-8140-workforce-tracker
+git clone https://github.com/CauseSpark/cmmc-grc.git
+cd cmmc-grc/programs/dod-8140-workforce-tracker
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements-dev.txt
 

@@ -82,9 +82,9 @@ Each workpaper ends with exactly one line, `**Conclusion:** Satisfied` or
 ## 6. Report
 
 Findings flow into the Security Assessment Report in
-[rmf-ato-package-templates](https://github.com/CauseSpark/rmf-ato-package-templates/blob/main/examples/acme-hr-portal/sar.md).
+[rmf-ato-package-templates](https://github.com/CauseSpark/cmmc-grc/blob/main/authorization-and-documents/rmf-ato-package-templates/examples/acme-hr-portal/sar.md).
 Each one is risk-rated there and becomes a POA&M item, which is tracked in
-[policy-and-poam-program](https://github.com/CauseSpark/policy-and-poam-program).
+[policy-and-poam-program](https://github.com/CauseSpark/cmmc-grc/tree/main/authorization-and-documents/policy-and-poam-program).
 
 ## Source
 

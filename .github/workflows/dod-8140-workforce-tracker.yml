@@ -1,9 +1,15 @@
-name: tests
+name: dod-8140-workforce-tracker
 
 on:
   push:
-    branches: [main]
+    paths:
+      - "programs/dod-8140-workforce-tracker/**"
+      - ".github/workflows/dod-8140-workforce-tracker.yml"
   pull_request:
+    paths:
+      - "programs/dod-8140-workforce-tracker/**"
+      - ".github/workflows/dod-8140-workforce-tracker.yml"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -11,6 +17,9 @@ permissions:
 jobs:
   pytest:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: programs/dod-8140-workforce-tracker
     strategy:
       matrix:
         python-version: ["3.10", "3.11", "3.12"]

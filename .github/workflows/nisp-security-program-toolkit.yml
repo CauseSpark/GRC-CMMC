@@ -1,9 +1,15 @@
-name: tests
+name: nisp-security-program-toolkit
 
 on:
   push:
-    branches: [main]
+    paths:
+      - "programs/nisp-security-program-toolkit/**"
+      - ".github/workflows/nisp-security-program-toolkit.yml"
   pull_request:
+    paths:
+      - "programs/nisp-security-program-toolkit/**"
+      - ".github/workflows/nisp-security-program-toolkit.yml"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -11,6 +17,9 @@ permissions:
 jobs:
   pytest:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: programs/nisp-security-program-toolkit
     strategy:
       matrix:
         python-version: ["3.10", "3.12"]

@@ -9,7 +9,7 @@ here is my own summary.
 | Framework piece | How this repo uses it |
 |---|---|
 | SP 800-39 risk tiers | This is a **Tier 3 (information system)** assessment of one system |
-| SP 800-37 Rev 2 (RMF) | Supports RA-3 and the Monitor step: the [ConMon plan](https://github.com/CauseSpark/rmf-ato-package-templates/blob/main/examples/acme-hr-portal/conmon_plan.md) calls for an annual security review each November |
+| SP 800-37 Rev 2 (RMF) | Supports RA-3 and the Monitor step: the [ConMon plan](https://github.com/CauseSpark/cmmc-grc/blob/main/authorization-and-documents/rmf-ato-package-templates/examples/acme-hr-portal/conmon_plan.md) calls for an annual security review each November |
 | SP 800-53 Rev 5 | RA-3 (Risk Assessment) is the control this satisfies; every risk lists the controls that reduce it |
 | SP 800-30 Rev 1 | The process (Chapter 3) and the scoring tables (Appendices D, G, H, I) |
 
@@ -24,7 +24,7 @@ here is my own summary.
 | | 2-4 Determine likelihood | `likelihood_initiation`, `likelihood_adverse_impact`, Table G-5 |
 | | 2-5 Determine impact | `impact`, `impact_rationale` |
 | | 2-6 Determine risk | Table I-2 in `src/risk_model.py` and the workbook |
-| 3. Communicate | Share results with decision makers | The report, the Excel register, and the [briefings repo](https://github.com/CauseSpark/security-risk-briefings) |
+| 3. Communicate | Share results with decision makers | The report, the Excel register, and the [briefings repo](https://github.com/CauseSpark/cmmc-grc/tree/main/assessment-and-reporting/security-risk-briefings) |
 | 4. Maintain | Monitor risk factors and update | Section 7 below |
 
 ## 3. Threat sources (Task 2-1)

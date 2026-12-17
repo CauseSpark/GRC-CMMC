@@ -1,8 +1,15 @@
-name: tests
+name: security-risk-briefings
 
 on:
   push:
+    paths:
+      - "assessment-and-reporting/security-risk-briefings/**"
+      - ".github/workflows/security-risk-briefings.yml"
   pull_request:
+    paths:
+      - "assessment-and-reporting/security-risk-briefings/**"
+      - ".github/workflows/security-risk-briefings.yml"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -10,6 +17,9 @@ permissions:
 jobs:
   pytest:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: assessment-and-reporting/security-risk-briefings
     strategy:
       matrix:
         python-version: ["3.10", "3.11", "3.12"]
@@ -27,11 +37,14 @@ jobs:
 
   deck:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: assessment-and-reporting/security-risk-briefings
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
       - name: Build the deck from the facts file
-        working-directory: deck
+        working-directory: assessment-and-reporting/security-risk-briefings/deck
         run: npm install && node build_deck.js

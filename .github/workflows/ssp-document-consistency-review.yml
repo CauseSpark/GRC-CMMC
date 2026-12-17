@@ -1,9 +1,15 @@
-name: tests
+name: ssp-document-consistency-review
 
 on:
   push:
-    branches: [main]
+    paths:
+      - "authorization-and-documents/ssp-document-consistency-review/**"
+      - ".github/workflows/ssp-document-consistency-review.yml"
   pull_request:
+    paths:
+      - "authorization-and-documents/ssp-document-consistency-review/**"
+      - ".github/workflows/ssp-document-consistency-review.yml"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -11,6 +17,9 @@ permissions:
 jobs:
   pytest:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: authorization-and-documents/ssp-document-consistency-review
     strategy:
       matrix:
         python-version: ["3.10", "3.11", "3.12"]

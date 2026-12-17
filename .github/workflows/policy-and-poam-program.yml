@@ -1,8 +1,15 @@
-name: tests
+name: policy-and-poam-program
 
 on:
   push:
+    paths:
+      - "authorization-and-documents/policy-and-poam-program/**"
+      - ".github/workflows/policy-and-poam-program.yml"
   pull_request:
+    paths:
+      - "authorization-and-documents/policy-and-poam-program/**"
+      - ".github/workflows/policy-and-poam-program.yml"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -10,6 +17,9 @@ permissions:
 jobs:
   pytest:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: authorization-and-documents/policy-and-poam-program
     strategy:
       matrix:
         python-version: ["3.10", "3.11", "3.12"]

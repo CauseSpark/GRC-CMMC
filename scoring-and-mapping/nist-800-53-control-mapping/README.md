@@ -1,6 +1,6 @@
 # nist-800-53-control-mapping
 
-[![tests](https://github.com/CauseSpark/nist-800-53-control-mapping/actions/workflows/tests.yml/badge.svg)](https://github.com/CauseSpark/nist-800-53-control-mapping/actions/workflows/tests.yml)
+[![tests](https://github.com/CauseSpark/cmmc-grc/actions/workflows/nist-800-53-control-mapping.yml/badge.svg)](https://github.com/CauseSpark/cmmc-grc/actions/workflows/nist-800-53-control-mapping.yml)
 
 Map NIST SP 800-53 Rev. 5 baselines, the SP 800-171 Rev. 3 crosswalk, and example Splunk detections to each other, then report which controls the detections actually support.
 
@@ -25,8 +25,8 @@ The 800-171r3 to 800-53 crosswalk here is the source-control list NIST publishes
 ## Quick start
 
 ```bash
-git clone https://github.com/CauseSpark/nist-800-53-control-mapping.git
-cd nist-800-53-control-mapping
+git clone https://github.com/CauseSpark/cmmc-grc.git
+cd cmmc-grc/scoring-and-mapping/nist-800-53-control-mapping
 python -m pip install -r requirements-dev.txt
 python -m pytest
 

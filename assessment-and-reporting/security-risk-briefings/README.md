@@ -1,6 +1,6 @@
 # security-risk-briefings
 
-[![tests](https://github.com/CauseSpark/security-risk-briefings/actions/workflows/tests.yml/badge.svg)](https://github.com/CauseSpark/security-risk-briefings/actions/workflows/tests.yml)
+[![tests](https://github.com/CauseSpark/cmmc-grc/actions/workflows/security-risk-briefings.yml/badge.svg)](https://github.com/CauseSpark/cmmc-grc/actions/workflows/security-risk-briefings.yml)
 
 Explaining security risk to people who aren't security people. This repo turns the technical
 results from my risk assessment, audit, and POA&M repos into:
@@ -26,8 +26,8 @@ and what to decide today. This repo practices that translation and makes it chec
 ## Quick start
 
 ```bash
-git clone https://github.com/CauseSpark/security-risk-briefings.git
-cd security-risk-briefings
+git clone https://github.com/CauseSpark/cmmc-grc.git
+cd cmmc-grc/assessment-and-reporting/security-risk-briefings
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements-dev.txt
 
@@ -115,9 +115,9 @@ below, the executive summary at 8 or below, and the status email template at 6 o
 
 Part 4 of a four-repo series on the same fictional system:
 
-1. [risk-assessment-800-30](https://github.com/CauseSpark/risk-assessment-800-30): what could go wrong and how bad it is
-2. [control-audit-evidence-kit](https://github.com/CauseSpark/control-audit-evidence-kit): how the controls were tested and what evidence backs each result
-3. [policy-and-poam-program](https://github.com/CauseSpark/policy-and-poam-program): the policies and the POA&M tracker that drives the fixes
+1. [risk-assessment-800-30](https://github.com/CauseSpark/cmmc-grc/tree/main/assessment-and-reporting/risk-assessment-800-30): what could go wrong and how bad it is
+2. [control-audit-evidence-kit](https://github.com/CauseSpark/cmmc-grc/tree/main/assessment-and-reporting/control-audit-evidence-kit): how the controls were tested and what evidence backs each result
+3. [policy-and-poam-program](https://github.com/CauseSpark/cmmc-grc/tree/main/authorization-and-documents/policy-and-poam-program): the policies and the POA&M tracker that drives the fixes
 4. **security-risk-briefings** (this repo): how it's explained to leadership
 
 ## Disclaimer

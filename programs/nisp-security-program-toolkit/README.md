@@ -1,6 +1,6 @@
 # NISP Security Program Toolkit
 
-[![tests](https://github.com/CauseSpark/nisp-security-program-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/CauseSpark/nisp-security-program-toolkit/actions/workflows/tests.yml)
+[![tests](https://github.com/CauseSpark/cmmc-grc/actions/workflows/nisp-security-program-toolkit.yml/badge.svg)](https://github.com/CauseSpark/cmmc-grc/actions/workflows/nisp-security-program-toolkit.yml)
 
 A study toolkit for building and checking an industrial security program under the National
 Industrial Security Program (NISP), written for a **fictional** cleared contractor, *Larkspur
@@ -53,8 +53,8 @@ tests/                                   pytest suite, including public-safety g
 Requires Python 3.10+. No runtime dependencies.
 
 ```bash
-git clone https://github.com/CauseSpark/nisp-security-program-toolkit.git
-cd nisp-security-program-toolkit
+git clone https://github.com/CauseSpark/cmmc-grc.git
+cd cmmc-grc/programs/nisp-security-program-toolkit
 
 # Run the report on the fictional sample
 python src/self_inspection_report.py tests/fixtures/sample_completed.md
