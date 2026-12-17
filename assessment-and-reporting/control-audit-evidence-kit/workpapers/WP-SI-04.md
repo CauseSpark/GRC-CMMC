@@ -20,7 +20,7 @@ within the SOC's SLA.
 
 All 32 alerts from five detections in Q3 2026. Each detection is mapped to the 800-53 controls it
 supports, the same way my
-[nist-800-53-control-mapping](https://github.com/CauseSpark/cmmc-grc/tree/main/scoring-and-mapping/nist-800-53-control-mapping) repo maps
+[nist-800-53-control-mapping](https://github.com/CauseSpark/GRC-CMMC/tree/main/scoring-and-mapping/nist-800-53-control-mapping) repo maps
 Splunk searches. The portal runs on Linux, so these detections watch Linux authentication and
 audit events rather than Windows event codes.
 

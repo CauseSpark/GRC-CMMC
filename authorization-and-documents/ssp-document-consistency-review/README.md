@@ -1,6 +1,6 @@
 # SSP Document Consistency Review
 
-[![tests](https://github.com/CauseSpark/cmmc-grc/actions/workflows/ssp-document-consistency-review.yml/badge.svg)](https://github.com/CauseSpark/cmmc-grc/actions/workflows/ssp-document-consistency-review.yml)
+[![tests](https://github.com/CauseSpark/GRC-CMMC/actions/workflows/ssp-document-consistency-review.yml/badge.svg)](https://github.com/CauseSpark/GRC-CMMC/actions/workflows/ssp-document-consistency-review.yml)
 
 A repeatable method, templates, and a small Python checker for finding places where a
 **System Security Plan (SSP)** contradicts the **policies and procedures** that are
@@ -31,8 +31,8 @@ review**:
 ## Quick start
 
 ```bash
-git clone https://github.com/CauseSpark/cmmc-grc.git
-cd cmmc-grc/authorization-and-documents/ssp-document-consistency-review
+git clone https://github.com/CauseSpark/GRC-CMMC.git
+cd GRC-CMMC/authorization-and-documents/ssp-document-consistency-review
 
 # The checker uses only the standard library (Python 3.10+)
 python src/consistency_check.py examples/acme --config config/check_config.json

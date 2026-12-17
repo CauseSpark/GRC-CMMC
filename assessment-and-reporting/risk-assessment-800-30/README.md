@@ -1,13 +1,13 @@
 # risk-assessment-800-30
 
-[![tests](https://github.com/CauseSpark/cmmc-grc/actions/workflows/risk-assessment-800-30.yml/badge.svg)](https://github.com/CauseSpark/cmmc-grc/actions/workflows/risk-assessment-800-30.yml)
+[![tests](https://github.com/CauseSpark/GRC-CMMC/actions/workflows/risk-assessment-800-30.yml/badge.svg)](https://github.com/CauseSpark/GRC-CMMC/actions/workflows/risk-assessment-800-30.yml)
 
 A system-level risk assessment done the **NIST SP 800-30 Rev 1** way: threat sources, threat
 events, two-part likelihood, impact, and risk level. It produces a tested Python scoring model,
 a **live Excel risk register with a heat map**, and a written risk assessment report.
 
 The system is the fictional **Acme HR Portal** from my
-[rmf-ato-package-templates](https://github.com/CauseSpark/cmmc-grc/tree/main/authorization-and-documents/rmf-ato-package-templates) repo, so
+[rmf-ato-package-templates](https://github.com/CauseSpark/GRC-CMMC/tree/main/authorization-and-documents/rmf-ato-package-templates) repo, so
 every finding from that package's Security Assessment Report shows up here as a scored risk.
 
 > **Personal study material.** This is not official guidance from NIST or any agency, and it
@@ -36,8 +36,8 @@ whole workflow:
 ## Quick start
 
 ```bash
-git clone https://github.com/CauseSpark/cmmc-grc.git
-cd cmmc-grc/assessment-and-reporting/risk-assessment-800-30
+git clone https://github.com/CauseSpark/GRC-CMMC.git
+cd GRC-CMMC/assessment-and-reporting/risk-assessment-800-30
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements-dev.txt
 
@@ -126,9 +126,9 @@ checks that every formula result matches the Python model.
 This is part 1 of a four-repo series on the same fictional system:
 
 1. **risk-assessment-800-30** (this repo): what could go wrong and how bad it is
-2. [control-audit-evidence-kit](https://github.com/CauseSpark/cmmc-grc/tree/main/assessment-and-reporting/control-audit-evidence-kit): how the controls were tested and what evidence backs each result
-3. [policy-and-poam-program](https://github.com/CauseSpark/cmmc-grc/tree/main/authorization-and-documents/policy-and-poam-program): the policies and the POA&M tracker that drives the fixes
-4. [security-risk-briefings](https://github.com/CauseSpark/cmmc-grc/tree/main/assessment-and-reporting/security-risk-briefings): how it's explained to leadership
+2. [control-audit-evidence-kit](https://github.com/CauseSpark/GRC-CMMC/tree/main/assessment-and-reporting/control-audit-evidence-kit): how the controls were tested and what evidence backs each result
+3. [policy-and-poam-program](https://github.com/CauseSpark/GRC-CMMC/tree/main/authorization-and-documents/policy-and-poam-program): the policies and the POA&M tracker that drives the fixes
+4. [security-risk-briefings](https://github.com/CauseSpark/GRC-CMMC/tree/main/assessment-and-reporting/security-risk-briefings): how it's explained to leadership
 
 ## Disclaimer
 

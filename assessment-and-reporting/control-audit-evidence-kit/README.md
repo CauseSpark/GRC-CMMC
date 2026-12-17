@@ -1,6 +1,6 @@
 # control-audit-evidence-kit
 
-[![tests](https://github.com/CauseSpark/cmmc-grc/actions/workflows/control-audit-evidence-kit.yml/badge.svg)](https://github.com/CauseSpark/cmmc-grc/actions/workflows/control-audit-evidence-kit.yml)
+[![tests](https://github.com/CauseSpark/GRC-CMMC/actions/workflows/control-audit-evidence-kit.yml/badge.svg)](https://github.com/CauseSpark/GRC-CMMC/actions/workflows/control-audit-evidence-kit.yml)
 
 The evidence trail behind a security control assessment: an assessment plan, an evidence
 request (PBC) list, hashed evidence files, reproducible samples, automated control tests, and
@@ -8,7 +8,7 @@ one workpaper per control. A checker ties it all together and fails if any concl
 backed by evidence.
 
 It reconstructs how the five findings in the
-[Acme HR Portal SAR](https://github.com/CauseSpark/cmmc-grc/blob/main/authorization-and-documents/rmf-ato-package-templates/examples/acme-hr-portal/sar.md)
+[Acme HR Portal SAR](https://github.com/CauseSpark/GRC-CMMC/blob/main/authorization-and-documents/rmf-ato-package-templates/examples/acme-hr-portal/sar.md)
 were reached. Running the tests against the evidence reproduces each finding exactly.
 
 > **Personal study material.** This is not an official NIST or DoD product and does not
@@ -32,8 +32,8 @@ re-perform the test. This repo practices those steps on one system, end to end.
 ## Quick start
 
 ```bash
-git clone https://github.com/CauseSpark/cmmc-grc.git
-cd cmmc-grc/assessment-and-reporting/control-audit-evidence-kit
+git clone https://github.com/CauseSpark/GRC-CMMC.git
+cd GRC-CMMC/assessment-and-reporting/control-audit-evidence-kit
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements-dev.txt
 
@@ -125,10 +125,10 @@ origination types, both sample types, and both conclusions.
 
 Part 2 of a four-repo series on the same fictional system:
 
-1. [risk-assessment-800-30](https://github.com/CauseSpark/cmmc-grc/tree/main/assessment-and-reporting/risk-assessment-800-30): what could go wrong and how bad it is
+1. [risk-assessment-800-30](https://github.com/CauseSpark/GRC-CMMC/tree/main/assessment-and-reporting/risk-assessment-800-30): what could go wrong and how bad it is
 2. **control-audit-evidence-kit** (this repo): how the controls were tested and what evidence backs each result
-3. [policy-and-poam-program](https://github.com/CauseSpark/cmmc-grc/tree/main/authorization-and-documents/policy-and-poam-program): the policies and the POA&M tracker that drives the fixes
-4. [security-risk-briefings](https://github.com/CauseSpark/cmmc-grc/tree/main/assessment-and-reporting/security-risk-briefings): how it's explained to leadership
+3. [policy-and-poam-program](https://github.com/CauseSpark/GRC-CMMC/tree/main/authorization-and-documents/policy-and-poam-program): the policies and the POA&M tracker that drives the fixes
+4. [security-risk-briefings](https://github.com/CauseSpark/GRC-CMMC/tree/main/assessment-and-reporting/security-risk-briefings): how it's explained to leadership
 
 ## Disclaimer
 

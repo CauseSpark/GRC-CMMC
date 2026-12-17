@@ -1,6 +1,6 @@
 # zero-trust-reference
 
-[![tests](https://github.com/CauseSpark/cmmc-grc/actions/workflows/zero-trust-reference.yml/badge.svg)](https://github.com/CauseSpark/cmmc-grc/actions/workflows/zero-trust-reference.yml)
+[![tests](https://github.com/CauseSpark/GRC-CMMC/actions/workflows/zero-trust-reference.yml/badge.svg)](https://github.com/CauseSpark/GRC-CMMC/actions/workflows/zero-trust-reference.yml)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
@@ -56,8 +56,8 @@ zero-trust-reference/
 ## Quick start
 
 ```bash
-git clone https://github.com/CauseSpark/cmmc-grc.git
-cd cmmc-grc/scoring-and-mapping/zero-trust-reference
+git clone https://github.com/CauseSpark/GRC-CMMC.git
+cd GRC-CMMC/scoring-and-mapping/zero-trust-reference
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements-dev.txt
 

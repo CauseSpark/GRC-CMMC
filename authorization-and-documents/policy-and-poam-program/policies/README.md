@@ -1,9 +1,9 @@
 # Policy index: Acme Information Security Policy v4
 
 > **FICTIONAL.** This is the enterprise policy set the
-> [Acme HR Portal SSP](https://github.com/CauseSpark/cmmc-grc/blob/main/authorization-and-documents/rmf-ato-package-templates/examples/acme-hr-portal/ssp.md)
+> [Acme HR Portal SSP](https://github.com/CauseSpark/GRC-CMMC/blob/main/authorization-and-documents/rmf-ato-package-templates/examples/acme-hr-portal/ssp.md)
 > cites as "Acme Information Security Policy v4". The Engineering Enclave documents in
-> [ssp-document-consistency-review](https://github.com/CauseSpark/cmmc-grc/tree/main/authorization-and-documents/ssp-document-consistency-review)
+> [ssp-document-consistency-review](https://github.com/CauseSpark/GRC-CMMC/tree/main/authorization-and-documents/ssp-document-consistency-review)
 > are a separate, enclave-specific set with deliberately planted errors.
 
 | Document | Title | Version | Effective | Next review | Controls |

@@ -1,6 +1,6 @@
 # policy-and-poam-program
 
-[![tests](https://github.com/CauseSpark/cmmc-grc/actions/workflows/policy-and-poam-program.yml/badge.svg)](https://github.com/CauseSpark/cmmc-grc/actions/workflows/policy-and-poam-program.yml)
+[![tests](https://github.com/CauseSpark/GRC-CMMC/actions/workflows/policy-and-poam-program.yml/badge.svg)](https://github.com/CauseSpark/GRC-CMMC/actions/workflows/policy-and-poam-program.yml)
 
 A complete security policy set and a working POA&M program for the fictional Acme HR Portal:
 
@@ -18,7 +18,7 @@ A complete security policy set and a working POA&M program for the fictional Acm
 
 Writing a policy is the easy part. Keeping eight of them consistent with each other, with the
 SSP, and with what actually happens takes more. My
-[ssp-document-consistency-review](https://github.com/CauseSpark/cmmc-grc/tree/main/authorization-and-documents/ssp-document-consistency-review)
+[ssp-document-consistency-review](https://github.com/CauseSpark/GRC-CMMC/tree/main/authorization-and-documents/ssp-document-consistency-review)
 repo finds that kind of drift after the fact. This repo is the other half: a policy set built so
 drift **can't happen quietly**, plus the POA&M process that turns findings into tracked, dated fixes.
 
@@ -33,8 +33,8 @@ drift **can't happen quietly**, plus the POA&M process that turns findings into 
 ## Quick start
 
 ```bash
-git clone https://github.com/CauseSpark/cmmc-grc.git
-cd cmmc-grc/authorization-and-documents/policy-and-poam-program
+git clone https://github.com/CauseSpark/GRC-CMMC.git
+cd GRC-CMMC/authorization-and-documents/policy-and-poam-program
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements-dev.txt
 
@@ -93,8 +93,8 @@ Items come from three places, and each one traces back to its source:
 
 | Items | Source | Repo |
 |---|---|---|
-| POAM-0001 to 0004 | SAR findings AHR-2026-001 to 004 | [rmf-ato-package-templates](https://github.com/CauseSpark/cmmc-grc/tree/main/authorization-and-documents/rmf-ato-package-templates) |
-| POAM-0005 to 0007 | Risks R-01, R-08, R-04 | [risk-assessment-800-30](https://github.com/CauseSpark/cmmc-grc/tree/main/assessment-and-reporting/risk-assessment-800-30) |
+| POAM-0001 to 0004 | SAR findings AHR-2026-001 to 004 | [rmf-ato-package-templates](https://github.com/CauseSpark/GRC-CMMC/tree/main/authorization-and-documents/rmf-ato-package-templates) |
+| POAM-0005 to 0007 | Risks R-01, R-08, R-04 | [risk-assessment-800-30](https://github.com/CauseSpark/GRC-CMMC/tree/main/assessment-and-reporting/risk-assessment-800-30) |
 | POAM-0008 to 0010 | Weekly scans and an assessment observation | this repo |
 
 The full monthly report is in [`reports/poam_status_2026-11.md`](reports/poam_status_2026-11.md).
@@ -140,10 +140,10 @@ A test recalculates the workbook in LibreOffice and checks every flag and count 
 
 Part 3 of a four-repo series on the same fictional system:
 
-1. [risk-assessment-800-30](https://github.com/CauseSpark/cmmc-grc/tree/main/assessment-and-reporting/risk-assessment-800-30): what could go wrong and how bad it is
-2. [control-audit-evidence-kit](https://github.com/CauseSpark/cmmc-grc/tree/main/assessment-and-reporting/control-audit-evidence-kit): how the controls were tested and what evidence backs each result
+1. [risk-assessment-800-30](https://github.com/CauseSpark/GRC-CMMC/tree/main/assessment-and-reporting/risk-assessment-800-30): what could go wrong and how bad it is
+2. [control-audit-evidence-kit](https://github.com/CauseSpark/GRC-CMMC/tree/main/assessment-and-reporting/control-audit-evidence-kit): how the controls were tested and what evidence backs each result
 3. **policy-and-poam-program** (this repo): the policies and the POA&M tracker that drives the fixes
-4. [security-risk-briefings](https://github.com/CauseSpark/cmmc-grc/tree/main/assessment-and-reporting/security-risk-briefings): how it's explained to leadership
+4. [security-risk-briefings](https://github.com/CauseSpark/GRC-CMMC/tree/main/assessment-and-reporting/security-risk-briefings): how it's explained to leadership
 
 ## Disclaimer
 
